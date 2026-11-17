@@ -84,6 +84,7 @@ I enjoy exploring new technologies, experimenting with modern UI/UX ideas and mo
 
 [![Stripe](https://img.shields.io/badge/Stripe-635BFF?style=for-the-badge&logo=stripe&logoColor=white)](https://stripe.com/)
 [![Google AI](https://img.shields.io/badge/Google_AI-4285F4?style=for-the-badge&logo=google&logoColor=white)](https://ai.google.dev/)
+[![Upstash](https://img.shields.io/badge/Upstash-00E9A3?style=for-the-badge&logo=upstash&logoColor=black)](https://upstash.com/)
 [![ImgBB](https://img.shields.io/badge/ImgBB-2196F3?style=for-the-badge&logo=imagekit&logoColor=white)](https://imgbb.com/)
 [![Nodemailer](https://img.shields.io/badge/Nodemailer-22B573?style=for-the-badge&logo=gmail&logoColor=white)](https://nodemailer.com/)
 [![Railway](https://img.shields.io/badge/Railway-0B0D0E?style=for-the-badge&logo=railway&logoColor=white)](https://railway.app/)
